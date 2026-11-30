@@ -4,6 +4,8 @@ title: Developer Tools
 
 # Developer Tools
 
+- [`Reukix/Reloc`](../repos/reukix--reloc.md) — iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA) (⭐ 3949, week of 2026-11-30)
+- [`DeadInternetStudios/100x-engineer-skill`](../repos/deadinternetstudios--100x-engineer-skill.md) — 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code (⭐ 2754, week of 2026-11-30)
 - [`erkamyaman/rust-anything`](../repos/erkamyaman--rust-anything.md) — Rewrite your whole app in Rust, one piece at a time, checked against the original's recorded behavior at every step. CLIs, HTTP servers and libraries in TypeScript, Python, C, Go, Ruby and Java. (⭐ 8568, week of 2026-11-23)
 - [`EL4CTEO/fast-anything`](../repos/el4cteo--fast-anything.md) — Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same. (⭐ 2902, week of 2026-11-23)
 - [`R0Y00/Xbox2Windows`](../repos/r0y00--xbox2windows.md) — Static recompilation research for Xbox Series X|S software on x64 Windows, with source-built CPU and GPU tests. Full-game startup is unverified. (⭐ 1417, week of 2026-11-23)

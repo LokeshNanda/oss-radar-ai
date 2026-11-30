@@ -4,6 +4,12 @@ title: Other
 
 # Other
 
+- [`Marvisak/VIctory`](../repos/marvisak--victory.md) — An attempt at running GTA VI on PC (⭐ 14563, week of 2026-11-30)
+- [`trustno1-coder/VIctory-NVIDIA`](../repos/trustno1-coder--victory-nvidia.md) — VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included. (⭐ 10546, week of 2026-11-30)
+- [`ProjectLeonida/mandy`](../repos/projectleonida--mandy.md) — A continuation of Leonida, the Xbox > PC port interface for GTA VI (⭐ 3691, week of 2026-11-30)
+- [`fxceless/victory-fork`](../repos/fxceless--victory-fork.md) — Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files. (⭐ 3398, week of 2026-11-30)
+- [`gary23w/f-ck_data_brokers`](../repos/gary23w--f-ck-data-brokers.md) — f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. (⭐ 3079, week of 2026-11-30)
+- [`Leaf82770/windows-mica-backdrop-customizer`](../repos/leaf82770--windows-mica-backdrop-customizer.md) — Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications. (⭐ 1961, week of 2026-11-30)
 - [`ItsNotRexed/Leonida`](../repos/itsnotrexed--leonida.md) — Leonida Is A Native PC Recompilation Of The Xbox Version Of Grand Theft Auto 6 (⭐ 22827, week of 2026-11-23)
 - [`omonkeyz/xbox-emulator`](../repos/omonkeyz--xbox-emulator.md) — Progress notes for running Xbox Series X|S builds on PC (TomBox + rage9) (⭐ 1535, week of 2026-11-23)
 - [`Lemxy/WinRust`](../repos/lemxy--winrust.md) — Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe. (⭐ 1336, week of 2026-11-23)
