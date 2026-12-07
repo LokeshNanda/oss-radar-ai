@@ -4,6 +4,9 @@ title: AI & Agents
 
 # AI & Agents
 
+- [`HKUDS/Game-Anything`](../repos/hkuds--game-anything.md) — Game-Anything: Play Games. Learn Anything (⭐ 2036, week of 2026-12-07)
+- [`luka0x12/Lyra`](../repos/luka0x12--lyra.md) — A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline. (⭐ 1794, week of 2026-12-07)
+- [`okimesem1983/blender-ai-mcp-addon`](../repos/okimesem1983--blender-ai-mcp-addon.md) — AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration. (⭐ 1584, week of 2026-12-07)
 - [`alesha-pro/llm.asm`](../repos/alesha-pro--llm-asm.md) — Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies. (⭐ 4061, week of 2026-11-30)
 - [`nexu-io/opengame`](../repos/nexu-io--opengame.md) — The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more). (⭐ 4045, week of 2026-11-30)
 - [`bookwjitchieni1986/blender-ai-mcp-addon`](../repos/bookwjitchieni1986--blender-ai-mcp-addon.md) — AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration. (⭐ 2763, week of 2026-11-23)

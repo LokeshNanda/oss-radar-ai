@@ -5,6 +5,13 @@
 <link>https://lokeshnanda.github.io/oss-radar-ai/</link>
 <description>AI-curated GitHub trending repositories, updated weekly.</description>
 <item>
+<title>Open Source Radar — Week of 2026-12-07</title>
+<link>https://lokeshnanda.github.io/oss-radar-ai/reports/2026-12-07/</link>
+<guid>https://lokeshnanda.github.io/oss-radar-ai/reports/2026-12-07/</guid>
+<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+<description>&lt;ul&gt;&lt;li&gt;wrong-nebula/sculta — A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server&lt;/li&gt;&lt;li&gt;larpcity/larp — larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.&lt;/li&gt;&lt;li&gt;mxhm11cr/WSM — Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.&lt;/li&gt;&lt;li&gt;openai/mcpfs — MCP Filesystem Tools&lt;/li&gt;&lt;li&gt;ibelick/skills — Making things with agents.&lt;/li&gt;&lt;li&gt;HKUDS/Game-Anything — Game-Anything: Play Games. Learn Anything&lt;/li&gt;&lt;li&gt;luka0x12/Lyra — A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.&lt;/li&gt;&lt;li&gt;okimesem1983/blender-ai-mcp-addon — AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.&lt;/li&gt;&lt;li&gt;xikhar/pixelcore — An Agent Skill for making pixel art games and animations&lt;/li&gt;&lt;li&gt;Futureppo/fuck_baidunetdisk — 去你妈的限速，百度网盘不限速下载！&lt;/li&gt;&lt;/ul&gt;</description>
+</item>
+<item>
 <title>Open Source Radar — Week of 2026-11-30</title>
 <link>https://lokeshnanda.github.io/oss-radar-ai/reports/2026-11-30/</link>
 <guid>https://lokeshnanda.github.io/oss-radar-ai/reports/2026-11-30/</guid>
@@ -80,13 +87,6 @@
 <guid>https://lokeshnanda.github.io/oss-radar-ai/reports/2026-09-21/</guid>
 <pubDate>Mon, 21 Sep 2026 00:00:00 +0000</pubDate>
 <description>&lt;ul&gt;&lt;li&gt;browser-use/jev-ultrafast — i. am. speed.&lt;/li&gt;&lt;li&gt;NandhaKishorM/laya&lt;/li&gt;&lt;li&gt;tamaratran/fast-jev-compaction — Claude Code plugin that replaces the compaction summary with Jev decisions: every tool call and result is scored in one fast request, stale ones are dropped or truncated, everything kept stays verbatim.&lt;/li&gt;&lt;li&gt;zai-org/ZCode — Z.ai's coding agent harness. Powerful, intelligent, extensible.&lt;/li&gt;&lt;li&gt;robbietilton/Compositor — The Photoshop alternative for Mac&lt;/li&gt;&lt;li&gt;TheoLeeCJ/SemIf — Semantic ifs from open models, on a 3090 at home. Independent; not affiliated with Jev or TypeSafe.&lt;/li&gt;&lt;li&gt;mizorewww/laya-mlx — Native MLX runtime for Laya typed decision models — 7–14 ms short decisions on M3 Max. No text generation, PyTorch, or cloud API.&lt;/li&gt;&lt;li&gt;mcncarl/jianying-headless — Private source preview: native Jianying drafts, isolated editing/export, and standalone Agent Skill.&lt;/li&gt;&lt;li&gt;jarrodwatts/jev-trader — One AI trade decision every Monad block. Jev on Kuru MON-USDC.&lt;/li&gt;&lt;li&gt;TianyuCodings/NanoJev — A nano replica of Jev: parallel decisions, dynamic candidates, and an end-to-end training pipeline.&lt;/li&gt;&lt;/ul&gt;</description>
-</item>
-<item>
-<title>Open Source Radar — Week of 2026-09-14</title>
-<link>https://lokeshnanda.github.io/oss-radar-ai/reports/2026-09-14/</link>
-<guid>https://lokeshnanda.github.io/oss-radar-ai/reports/2026-09-14/</guid>
-<pubDate>Mon, 14 Sep 2026 00:00:00 +0000</pubDate>
-<description>&lt;ul&gt;&lt;li&gt;sdli1995/dlssg_for_sm86 — Here is a dlssg for RTX30 Series GPU &lt;/li&gt;&lt;li&gt;openai/NavierStokesAndEuler — Lean certificates accompanying Navier-Stokes and Euler results&lt;/li&gt;&lt;li&gt;Edge0-AI/Edge0&lt;/li&gt;&lt;li&gt;EverettFish/holo-card-studio — Turn the user's description or uploaded reference into a finished, editable Blender card and an interactive Three.js page. Preserve the requested subject, style, typography and destination. This skill contains code and text only; generated artwork belongs in the user's output project.&lt;/li&gt;&lt;li&gt;Vincentwei1021/anything2explainer — Topic in, narrated explainer video out. A Claude Code / Codex skill that turns any topic into a black-canvas motion-graphics explainer video with TTS voiceover, subtitles and a chapter progress bar. Chinese or English; every frame drawn in code with Remotion.&lt;/li&gt;&lt;li&gt;achimala/dream-loop — Agent skill for impressive 3D visuals using Blender + image gen + subagent critic&lt;/li&gt;&lt;li&gt;crwdla/tokentab — A CLI that reads Claude Code, Codex, and Gemini CLI session logs and works out how much they cost, by model, project, and day.&lt;/li&gt;&lt;li&gt;gazijarin/itsgiving — Express yourself in meetings (with memes, of course).&lt;/li&gt;&lt;li&gt;sumimakito/Mac-Duo — Wish you could bring the iPhone Duo effect to your MacBook?&lt;/li&gt;&lt;li&gt;SpaceDudem/text-humanizer — text-humanizer is an open-source project designed to convert text generated by AI to its "humanized" version. Bypasses the most of AI detectors such as Turnitin or GPTZero&lt;/li&gt;&lt;/ul&gt;</description>
 </item>
 </channel>
 </rss>

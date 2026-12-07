@@ -4,6 +4,12 @@ title: Developer Tools
 
 # Developer Tools
 
+- [`wrong-nebula/sculta`](../repos/wrong-nebula--sculta.md) — A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server (⭐ 12445, week of 2026-12-07)
+- [`larpcity/larp`](../repos/larpcity--larp.md) — larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets. (⭐ 8508, week of 2026-12-07)
+- [`mxhm11cr/WSM`](../repos/mxhm11cr--wsm.md) — Run macOS applications on your Windows desktop, with a background runtime and integrated app windows. (⭐ 4911, week of 2026-12-07)
+- [`openai/mcpfs`](../repos/openai--mcpfs.md) — MCP Filesystem Tools (⭐ 2892, week of 2026-12-07)
+- [`ibelick/skills`](../repos/ibelick--skills.md) — Making things with agents. (⭐ 2355, week of 2026-12-07)
+- [`Futureppo/fuck_baidunetdisk`](../repos/futureppo--fuck-baidunetdisk.md) — 去你妈的限速，百度网盘不限速下载！ (⭐ 1370, week of 2026-12-07)
 - [`Reukix/Reloc`](../repos/reukix--reloc.md) — iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA) (⭐ 3949, week of 2026-11-30)
 - [`DeadInternetStudios/100x-engineer-skill`](../repos/deadinternetstudios--100x-engineer-skill.md) — 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code (⭐ 2754, week of 2026-11-30)
 - [`erkamyaman/rust-anything`](../repos/erkamyaman--rust-anything.md) — Rewrite your whole app in Rust, one piece at a time, checked against the original's recorded behavior at every step. CLIs, HTTP servers and libraries in TypeScript, Python, C, Go, Ruby and Java. (⭐ 8568, week of 2026-11-23)

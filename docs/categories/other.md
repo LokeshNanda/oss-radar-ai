@@ -4,6 +4,7 @@ title: Other
 
 # Other
 
+- [`xikhar/pixelcore`](../repos/xikhar--pixelcore.md) — An Agent Skill for making pixel art games and animations (⭐ 1380, week of 2026-12-07)
 - [`Marvisak/VIctory`](../repos/marvisak--victory.md) — An attempt at running GTA VI on PC (⭐ 14563, week of 2026-11-30)
 - [`trustno1-coder/VIctory-NVIDIA`](../repos/trustno1-coder--victory-nvidia.md) — VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included. (⭐ 10546, week of 2026-11-30)
 - [`ProjectLeonida/mandy`](../repos/projectleonida--mandy.md) — A continuation of Leonida, the Xbox > PC port interface for GTA VI (⭐ 3691, week of 2026-11-30)

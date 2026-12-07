@@ -1,6 +1,116 @@
 {
   "repos": [
     {
+      "category": "Developer Tools",
+      "date_featured": "2026-12-07",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents \u2014 3D B-rep modeling engine, CLI, and MCP server",
+      "full_name": "wrong-nebula/sculta",
+      "html_url": "https://github.com/wrong-nebula/sculta",
+      "id": 1481116531,
+      "language": "Rust",
+      "page": "repos/wrong-nebula--sculta.md",
+      "stars_at_feature": 12445
+    },
+    {
+      "category": "Developer Tools",
+      "date_featured": "2026-12-07",
+      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "full_name": "larpcity/larp",
+      "html_url": "https://github.com/larpcity/larp",
+      "id": 1484590534,
+      "language": "HLSL",
+      "page": "repos/larpcity--larp.md",
+      "stars_at_feature": 8508
+    },
+    {
+      "category": "Developer Tools",
+      "date_featured": "2026-12-07",
+      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "full_name": "mxhm11cr/WSM",
+      "html_url": "https://github.com/mxhm11cr/WSM",
+      "id": 1480450111,
+      "language": "C++",
+      "page": "repos/mxhm11cr--wsm.md",
+      "stars_at_feature": 4911
+    },
+    {
+      "category": "Developer Tools",
+      "date_featured": "2026-12-07",
+      "description": "MCP Filesystem Tools",
+      "full_name": "openai/mcpfs",
+      "html_url": "https://github.com/openai/mcpfs",
+      "id": 1479971891,
+      "language": "Rust",
+      "page": "repos/openai--mcpfs.md",
+      "stars_at_feature": 2892
+    },
+    {
+      "category": "Developer Tools",
+      "date_featured": "2026-12-07",
+      "description": "Making things with agents.",
+      "full_name": "ibelick/skills",
+      "html_url": "https://github.com/ibelick/skills",
+      "id": 1477558518,
+      "language": "Markdown",
+      "page": "repos/ibelick--skills.md",
+      "stars_at_feature": 2355
+    },
+    {
+      "category": "AI & Agents",
+      "date_featured": "2026-12-07",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "full_name": "HKUDS/Game-Anything",
+      "html_url": "https://github.com/HKUDS/Game-Anything",
+      "id": 1485412935,
+      "language": "JavaScript",
+      "page": "repos/hkuds--game-anything.md",
+      "stars_at_feature": 2036
+    },
+    {
+      "category": "AI & Agents",
+      "date_featured": "2026-12-07",
+      "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "full_name": "luka0x12/Lyra",
+      "html_url": "https://github.com/luka0x12/Lyra",
+      "id": 1481287807,
+      "language": "Python",
+      "page": "repos/luka0x12--lyra.md",
+      "stars_at_feature": 1794
+    },
+    {
+      "category": "AI & Agents",
+      "date_featured": "2026-12-07",
+      "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+      "full_name": "okimesem1983/blender-ai-mcp-addon",
+      "html_url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+      "id": 1483664307,
+      "language": null,
+      "page": "repos/okimesem1983--blender-ai-mcp-addon.md",
+      "stars_at_feature": 1584
+    },
+    {
+      "category": "Other",
+      "date_featured": "2026-12-07",
+      "description": "An Agent Skill for making pixel art games and animations",
+      "full_name": "xikhar/pixelcore",
+      "html_url": "https://github.com/xikhar/pixelcore",
+      "id": 1482853152,
+      "language": "JavaScript",
+      "page": "repos/xikhar--pixelcore.md",
+      "stars_at_feature": 1380
+    },
+    {
+      "category": "Developer Tools",
+      "date_featured": "2026-12-07",
+      "description": "\u53bb\u4f60\u5988\u7684\u9650\u901f\uff0c\u767e\u5ea6\u7f51\u76d8\u4e0d\u9650\u901f\u4e0b\u8f7d\uff01",
+      "full_name": "Futureppo/fuck_baidunetdisk",
+      "html_url": "https://github.com/Futureppo/fuck_baidunetdisk",
+      "id": 1477787589,
+      "language": "Go",
+      "page": "repos/futureppo--fuck-baidunetdisk.md",
+      "stars_at_feature": 1370
+    },
+    {
       "category": "Other",
       "date_featured": "2026-11-30",
       "description": "An attempt at running GTA VI on PC",

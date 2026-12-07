@@ -1,115 +1,115 @@
 {
-  "generated_on": "2026-11-30",
+  "generated_on": "2026-12-07",
   "repos": [
     {
-      "category": "Other",
-      "date_featured": "2026-11-30",
-      "description": "An attempt at running GTA VI on PC",
-      "full_name": "Marvisak/VIctory",
-      "html_url": "https://github.com/Marvisak/VIctory",
-      "id": 1469344551,
+      "category": "Developer Tools",
+      "date_featured": "2026-12-07",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents \u2014 3D B-rep modeling engine, CLI, and MCP server",
+      "full_name": "wrong-nebula/sculta",
+      "html_url": "https://github.com/wrong-nebula/sculta",
+      "id": 1481116531,
       "language": "Rust",
-      "page": "repos/marvisak--victory.md",
-      "stars_at_feature": 14563
-    },
-    {
-      "category": "Other",
-      "date_featured": "2026-11-30",
-      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
-      "full_name": "trustno1-coder/VIctory-NVIDIA",
-      "html_url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-      "id": 1472451283,
-      "language": "Rust",
-      "page": "repos/trustno1-coder--victory-nvidia.md",
-      "stars_at_feature": 10546
-    },
-    {
-      "category": "AI & Agents",
-      "date_featured": "2026-11-30",
-      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-      "full_name": "alesha-pro/llm.asm",
-      "html_url": "https://github.com/alesha-pro/llm.asm",
-      "id": 1471422729,
-      "language": "Python",
-      "page": "repos/alesha-pro--llm-asm.md",
-      "stars_at_feature": 4061
-    },
-    {
-      "category": "AI & Agents",
-      "date_featured": "2026-11-30",
-      "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-      "full_name": "nexu-io/opengame",
-      "html_url": "https://github.com/nexu-io/opengame",
-      "id": 1471624301,
-      "language": "TypeScript",
-      "page": "repos/nexu-io--opengame.md",
-      "stars_at_feature": 4045
+      "page": "repos/wrong-nebula--sculta.md",
+      "stars_at_feature": 12445
     },
     {
       "category": "Developer Tools",
-      "date_featured": "2026-11-30",
-      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
-      "full_name": "Reukix/Reloc",
-      "html_url": "https://github.com/Reukix/Reloc",
-      "id": 1472124387,
-      "language": "Swift",
-      "page": "repos/reukix--reloc.md",
-      "stars_at_feature": 3949
-    },
-    {
-      "category": "Other",
-      "date_featured": "2026-11-30",
-      "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
-      "full_name": "ProjectLeonida/mandy",
-      "html_url": "https://github.com/ProjectLeonida/mandy",
-      "id": 1469441675,
-      "language": "Python",
-      "page": "repos/projectleonida--mandy.md",
-      "stars_at_feature": 3691
-    },
-    {
-      "category": "Other",
-      "date_featured": "2026-11-30",
-      "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
-      "full_name": "fxceless/victory-fork",
-      "html_url": "https://github.com/fxceless/victory-fork",
-      "id": 1470579726,
-      "language": "Rust",
-      "page": "repos/fxceless--victory-fork.md",
-      "stars_at_feature": 3398
-    },
-    {
-      "category": "Other",
-      "date_featured": "2026-11-30",
-      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "full_name": "gary23w/f-ck_data_brokers",
-      "html_url": "https://github.com/gary23w/f-ck_data_brokers",
-      "id": 1473500322,
-      "language": "Python",
-      "page": "repos/gary23w--f-ck-data-brokers.md",
-      "stars_at_feature": 3079
+      "date_featured": "2026-12-07",
+      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "full_name": "larpcity/larp",
+      "html_url": "https://github.com/larpcity/larp",
+      "id": 1484590534,
+      "language": "HLSL",
+      "page": "repos/larpcity--larp.md",
+      "stars_at_feature": 8508
     },
     {
       "category": "Developer Tools",
-      "date_featured": "2026-11-30",
-      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-      "full_name": "DeadInternetStudios/100x-engineer-skill",
-      "html_url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-      "id": 1468649172,
+      "date_featured": "2026-12-07",
+      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "full_name": "mxhm11cr/WSM",
+      "html_url": "https://github.com/mxhm11cr/WSM",
+      "id": 1480450111,
+      "language": "C++",
+      "page": "repos/mxhm11cr--wsm.md",
+      "stars_at_feature": 4911
+    },
+    {
+      "category": "Developer Tools",
+      "date_featured": "2026-12-07",
+      "description": "MCP Filesystem Tools",
+      "full_name": "openai/mcpfs",
+      "html_url": "https://github.com/openai/mcpfs",
+      "id": 1479971891,
+      "language": "Rust",
+      "page": "repos/openai--mcpfs.md",
+      "stars_at_feature": 2892
+    },
+    {
+      "category": "Developer Tools",
+      "date_featured": "2026-12-07",
+      "description": "Making things with agents.",
+      "full_name": "ibelick/skills",
+      "html_url": "https://github.com/ibelick/skills",
+      "id": 1477558518,
+      "language": "Markdown",
+      "page": "repos/ibelick--skills.md",
+      "stars_at_feature": 2355
+    },
+    {
+      "category": "AI & Agents",
+      "date_featured": "2026-12-07",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "full_name": "HKUDS/Game-Anything",
+      "html_url": "https://github.com/HKUDS/Game-Anything",
+      "id": 1485412935,
       "language": "JavaScript",
-      "page": "repos/deadinternetstudios--100x-engineer-skill.md",
-      "stars_at_feature": 2754
+      "page": "repos/hkuds--game-anything.md",
+      "stars_at_feature": 2036
+    },
+    {
+      "category": "AI & Agents",
+      "date_featured": "2026-12-07",
+      "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "full_name": "luka0x12/Lyra",
+      "html_url": "https://github.com/luka0x12/Lyra",
+      "id": 1481287807,
+      "language": "Python",
+      "page": "repos/luka0x12--lyra.md",
+      "stars_at_feature": 1794
+    },
+    {
+      "category": "AI & Agents",
+      "date_featured": "2026-12-07",
+      "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+      "full_name": "okimesem1983/blender-ai-mcp-addon",
+      "html_url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+      "id": 1483664307,
+      "language": null,
+      "page": "repos/okimesem1983--blender-ai-mcp-addon.md",
+      "stars_at_feature": 1584
     },
     {
       "category": "Other",
-      "date_featured": "2026-11-30",
-      "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
-      "full_name": "Leaf82770/windows-mica-backdrop-customizer",
-      "html_url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
-      "id": 1474596017,
-      "language": "C#",
-      "page": "repos/leaf82770--windows-mica-backdrop-customizer.md",
-      "stars_at_feature": 1961
+      "date_featured": "2026-12-07",
+      "description": "An Agent Skill for making pixel art games and animations",
+      "full_name": "xikhar/pixelcore",
+      "html_url": "https://github.com/xikhar/pixelcore",
+      "id": 1482853152,
+      "language": "JavaScript",
+      "page": "repos/xikhar--pixelcore.md",
+      "stars_at_feature": 1380
+    },
+    {
+      "category": "Developer Tools",
+      "date_featured": "2026-12-07",
+      "description": "\u53bb\u4f60\u5988\u7684\u9650\u901f\uff0c\u767e\u5ea6\u7f51\u76d8\u4e0d\u9650\u901f\u4e0b\u8f7d\uff01",
+      "full_name": "Futureppo/fuck_baidunetdisk",
+      "html_url": "https://github.com/Futureppo/fuck_baidunetdisk",
+      "id": 1477787589,
+      "language": "Go",
+      "page": "repos/futureppo--fuck-baidunetdisk.md",
+      "stars_at_feature": 1370
     }
   ]
 }

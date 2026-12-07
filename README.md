@@ -16,18 +16,18 @@ Every Monday, this project finds the most-starred repositories created on GitHub
 ## 📡 This week's radar
 
 <!-- RADAR:START -->
-_Week of 2026-11-30_
+_Week of 2026-12-07_
 
-- [`Marvisak/VIctory`](https://github.com/Marvisak/VIctory) — An attempt at running GTA VI on PC ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/marvisak--victory/))
-- [`trustno1-coder/VIctory-NVIDIA`](https://github.com/trustno1-coder/VIctory-NVIDIA) — VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/trustno1-coder--victory-nvidia/))
-- [`alesha-pro/llm.asm`](https://github.com/alesha-pro/llm.asm) — Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/alesha-pro--llm-asm/))
-- [`nexu-io/opengame`](https://github.com/nexu-io/opengame) — The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more). ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/nexu-io--opengame/))
-- [`Reukix/Reloc`](https://github.com/Reukix/Reloc) — iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA) ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/reukix--reloc/))
-- [`ProjectLeonida/mandy`](https://github.com/ProjectLeonida/mandy) — A continuation of Leonida, the Xbox > PC port interface for GTA VI ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/projectleonida--mandy/))
-- [`fxceless/victory-fork`](https://github.com/fxceless/victory-fork) — Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/fxceless--victory-fork/))
-- [`gary23w/f-ck_data_brokers`](https://github.com/gary23w/f-ck_data_brokers) — f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/gary23w--f-ck-data-brokers/))
-- [`DeadInternetStudios/100x-engineer-skill`](https://github.com/DeadInternetStudios/100x-engineer-skill) — 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/deadinternetstudios--100x-engineer-skill/))
-- [`Leaf82770/windows-mica-backdrop-customizer`](https://github.com/Leaf82770/windows-mica-backdrop-customizer) — Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/leaf82770--windows-mica-backdrop-customizer/))
+- [`wrong-nebula/sculta`](https://github.com/wrong-nebula/sculta) — A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/wrong-nebula--sculta/))
+- [`larpcity/larp`](https://github.com/larpcity/larp) — larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/larpcity--larp/))
+- [`mxhm11cr/WSM`](https://github.com/mxhm11cr/WSM) — Run macOS applications on your Windows desktop, with a background runtime and integrated app windows. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/mxhm11cr--wsm/))
+- [`openai/mcpfs`](https://github.com/openai/mcpfs) — MCP Filesystem Tools ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/openai--mcpfs/))
+- [`ibelick/skills`](https://github.com/ibelick/skills) — Making things with agents. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/ibelick--skills/))
+- [`HKUDS/Game-Anything`](https://github.com/HKUDS/Game-Anything) — Game-Anything: Play Games. Learn Anything ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/hkuds--game-anything/))
+- [`luka0x12/Lyra`](https://github.com/luka0x12/Lyra) — A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/luka0x12--lyra/))
+- [`okimesem1983/blender-ai-mcp-addon`](https://github.com/okimesem1983/blender-ai-mcp-addon) — AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/okimesem1983--blender-ai-mcp-addon/))
+- [`xikhar/pixelcore`](https://github.com/xikhar/pixelcore) — An Agent Skill for making pixel art games and animations ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/xikhar--pixelcore/))
+- [`Futureppo/fuck_baidunetdisk`](https://github.com/Futureppo/fuck_baidunetdisk) — 去你妈的限速，百度网盘不限速下载！ ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/futureppo--fuck-baidunetdisk/))
 <!-- RADAR:END -->
 
 ---
