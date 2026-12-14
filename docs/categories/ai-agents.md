@@ -4,6 +4,9 @@ title: AI & Agents
 
 # AI & Agents
 
+- [`51bodila/all-uncensored-ai`](../repos/51bodila--all-uncensored-ai.md) — Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. (⭐ 6629, week of 2026-12-14)
+- [`RitOnchain/awesome-free-ai-apis`](../repos/ritonchain--awesome-free-ai-apis.md) — Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month. (⭐ 2846, week of 2026-12-14)
+- [`ACE-Music/ACE-Music-V1-Flash`](../repos/ace-music--ace-music-v1-flash.md) — ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++. (⭐ 2404, week of 2026-12-14)
 - [`HKUDS/Game-Anything`](../repos/hkuds--game-anything.md) — Game-Anything: Play Games. Learn Anything (⭐ 2036, week of 2026-12-07)
 - [`luka0x12/Lyra`](../repos/luka0x12--lyra.md) — A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline. (⭐ 1794, week of 2026-12-07)
 - [`okimesem1983/blender-ai-mcp-addon`](../repos/okimesem1983--blender-ai-mcp-addon.md) — AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration. (⭐ 1584, week of 2026-12-07)

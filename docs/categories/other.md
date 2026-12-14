@@ -4,6 +4,8 @@ title: Other
 
 # Other
 
+- [`tiann/iDroid`](../repos/tiann--idroid.md) — Open an app. You're in iOS. (⭐ 12934, week of 2026-12-14)
+- [`QwenLM/Qwen-SVG`](../repos/qwenlm--qwen-svg.md) (⭐ 3248, week of 2026-12-14)
 - [`xikhar/pixelcore`](../repos/xikhar--pixelcore.md) — An Agent Skill for making pixel art games and animations (⭐ 1380, week of 2026-12-07)
 - [`Marvisak/VIctory`](../repos/marvisak--victory.md) — An attempt at running GTA VI on PC (⭐ 14563, week of 2026-11-30)
 - [`trustno1-coder/VIctory-NVIDIA`](../repos/trustno1-coder--victory-nvidia.md) — VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included. (⭐ 10546, week of 2026-11-30)

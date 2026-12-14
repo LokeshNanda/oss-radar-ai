@@ -4,6 +4,9 @@ title: Developer Tools
 
 # Developer Tools
 
+- [`51bodila/quant-trading-math`](../repos/51bodila--quant-trading-math.md) — The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included. (⭐ 3886, week of 2026-12-14)
+- [`anshpay/simbox`](../repos/anshpay--simbox.md) — Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM. (⭐ 3340, week of 2026-12-14)
+- [`sai2fast/zword`](../repos/sai2fast--zword.md) — The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes. (⭐ 2969, week of 2026-12-14)
 - [`wrong-nebula/sculta`](../repos/wrong-nebula--sculta.md) — A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server (⭐ 12445, week of 2026-12-07)
 - [`larpcity/larp`](../repos/larpcity--larp.md) — larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets. (⭐ 8508, week of 2026-12-07)
 - [`mxhm11cr/WSM`](../repos/mxhm11cr--wsm.md) — Run macOS applications on your Windows desktop, with a background runtime and integrated app windows. (⭐ 4911, week of 2026-12-07)

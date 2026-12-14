@@ -16,18 +16,18 @@ Every Monday, this project finds the most-starred repositories created on GitHub
 ## 📡 This week's radar
 
 <!-- RADAR:START -->
-_Week of 2026-12-07_
+_Week of 2026-12-14_
 
-- [`wrong-nebula/sculta`](https://github.com/wrong-nebula/sculta) — A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/wrong-nebula--sculta/))
-- [`larpcity/larp`](https://github.com/larpcity/larp) — larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/larpcity--larp/))
-- [`mxhm11cr/WSM`](https://github.com/mxhm11cr/WSM) — Run macOS applications on your Windows desktop, with a background runtime and integrated app windows. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/mxhm11cr--wsm/))
-- [`openai/mcpfs`](https://github.com/openai/mcpfs) — MCP Filesystem Tools ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/openai--mcpfs/))
-- [`ibelick/skills`](https://github.com/ibelick/skills) — Making things with agents. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/ibelick--skills/))
-- [`HKUDS/Game-Anything`](https://github.com/HKUDS/Game-Anything) — Game-Anything: Play Games. Learn Anything ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/hkuds--game-anything/))
-- [`luka0x12/Lyra`](https://github.com/luka0x12/Lyra) — A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/luka0x12--lyra/))
-- [`okimesem1983/blender-ai-mcp-addon`](https://github.com/okimesem1983/blender-ai-mcp-addon) — AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/okimesem1983--blender-ai-mcp-addon/))
-- [`xikhar/pixelcore`](https://github.com/xikhar/pixelcore) — An Agent Skill for making pixel art games and animations ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/xikhar--pixelcore/))
-- [`Futureppo/fuck_baidunetdisk`](https://github.com/Futureppo/fuck_baidunetdisk) — 去你妈的限速，百度网盘不限速下载！ ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/futureppo--fuck-baidunetdisk/))
+- [`tiann/iDroid`](https://github.com/tiann/iDroid) — Open an app. You're in iOS. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/tiann--idroid/))
+- [`51bodila/all-uncensored-ai`](https://github.com/51bodila/all-uncensored-ai) — Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/51bodila--all-uncensored-ai/))
+- [`RitOnchain/awesome-claude-trading`](https://github.com/RitOnchain/awesome-claude-trading) — Curated list of awesome Claude trading resources. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/ritonchain--awesome-claude-trading/))
+- [`51bodila/quant-trading-math`](https://github.com/51bodila/quant-trading-math) — The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/51bodila--quant-trading-math/))
+- [`anshpay/simbox`](https://github.com/anshpay/simbox) — Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/anshpay--simbox/))
+- [`Misakago/langcore-live2d-studio`](https://github.com/Misakago/langcore-live2d-studio) — LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台 ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/misakago--langcore-live2d-studio/))
+- [`QwenLM/Qwen-SVG`](https://github.com/QwenLM/Qwen-SVG) ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/qwenlm--qwen-svg/))
+- [`sai2fast/zword`](https://github.com/sai2fast/zword) — The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/sai2fast--zword/))
+- [`RitOnchain/awesome-free-ai-apis`](https://github.com/RitOnchain/awesome-free-ai-apis) — Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/ritonchain--awesome-free-ai-apis/))
+- [`ACE-Music/ACE-Music-V1-Flash`](https://github.com/ACE-Music/ACE-Music-V1-Flash) — ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/ace-music--ace-music-v1-flash/))
 <!-- RADAR:END -->
 
 ---

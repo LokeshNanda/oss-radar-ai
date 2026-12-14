@@ -1,6 +1,116 @@
 {
   "repos": [
     {
+      "category": "Other",
+      "date_featured": "2026-12-14",
+      "description": "Open an app. You're in iOS.",
+      "full_name": "tiann/iDroid",
+      "html_url": "https://github.com/tiann/iDroid",
+      "id": 1489890511,
+      "language": "C++",
+      "page": "repos/tiann--idroid.md",
+      "stars_at_feature": 12934
+    },
+    {
+      "category": "AI & Agents",
+      "date_featured": "2026-12-14",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "full_name": "51bodila/all-uncensored-ai",
+      "html_url": "https://github.com/51bodila/all-uncensored-ai",
+      "id": 1491559010,
+      "language": "Python",
+      "page": "repos/51bodila--all-uncensored-ai.md",
+      "stars_at_feature": 6629
+    },
+    {
+      "category": "Data & Analytics",
+      "date_featured": "2026-12-14",
+      "description": "Curated list of awesome Claude trading resources.",
+      "full_name": "RitOnchain/awesome-claude-trading",
+      "html_url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "id": 1488329923,
+      "language": "Python",
+      "page": "repos/ritonchain--awesome-claude-trading.md",
+      "stars_at_feature": 4581
+    },
+    {
+      "category": "Developer Tools",
+      "date_featured": "2026-12-14",
+      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "full_name": "51bodila/quant-trading-math",
+      "html_url": "https://github.com/51bodila/quant-trading-math",
+      "id": 1490501084,
+      "language": "Python",
+      "page": "repos/51bodila--quant-trading-math.md",
+      "stars_at_feature": 3886
+    },
+    {
+      "category": "Developer Tools",
+      "date_featured": "2026-12-14",
+      "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+      "full_name": "anshpay/simbox",
+      "html_url": "https://github.com/anshpay/simbox",
+      "id": 1488390077,
+      "language": "Python",
+      "page": "repos/anshpay--simbox.md",
+      "stars_at_feature": 3340
+    },
+    {
+      "category": "Web & Frontend",
+      "date_featured": "2026-12-14",
+      "description": "LangCore Live2D Studio \u00b7 \u8bed\u6838\u9171\u516c\u76ca\u7ad9 \u00b7 \u5f00\u6e90 WebGL2 \u52a8\u753b\u4e0e\u672c\u5730\u9762\u6355\u5de5\u4f5c\u53f0",
+      "full_name": "Misakago/langcore-live2d-studio",
+      "html_url": "https://github.com/Misakago/langcore-live2d-studio",
+      "id": 1489850156,
+      "language": "TypeScript",
+      "page": "repos/misakago--langcore-live2d-studio.md",
+      "stars_at_feature": 3303
+    },
+    {
+      "category": "Other",
+      "date_featured": "2026-12-14",
+      "description": null,
+      "full_name": "QwenLM/Qwen-SVG",
+      "html_url": "https://github.com/QwenLM/Qwen-SVG",
+      "id": 1488556006,
+      "language": null,
+      "page": "repos/qwenlm--qwen-svg.md",
+      "stars_at_feature": 3248
+    },
+    {
+      "category": "Developer Tools",
+      "date_featured": "2026-12-14",
+      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "full_name": "sai2fast/zword",
+      "html_url": "https://github.com/sai2fast/zword",
+      "id": 1486665636,
+      "language": "Rust",
+      "page": "repos/sai2fast--zword.md",
+      "stars_at_feature": 2969
+    },
+    {
+      "category": "AI & Agents",
+      "date_featured": "2026-12-14",
+      "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "full_name": "RitOnchain/awesome-free-ai-apis",
+      "html_url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "id": 1491482026,
+      "language": "Python",
+      "page": "repos/ritonchain--awesome-free-ai-apis.md",
+      "stars_at_feature": 2846
+    },
+    {
+      "category": "AI & Agents",
+      "date_featured": "2026-12-14",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "full_name": "ACE-Music/ACE-Music-V1-Flash",
+      "html_url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "id": 1492178819,
+      "language": "Python",
+      "page": "repos/ace-music--ace-music-v1-flash.md",
+      "stars_at_feature": 2404
+    },
+    {
       "category": "Developer Tools",
       "date_featured": "2026-12-07",
       "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents \u2014 3D B-rep modeling engine, CLI, and MCP server",
