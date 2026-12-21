@@ -70,7 +70,9 @@ def test_get_repository_by_id():
         "created_at": "2026-07-01T00:00:00Z",
         "updated_at": "2026-07-02T00:00:00Z",
         "owner": {"login": "owner"},
+        "homepage": "https://example.com",
     }
     client = make_client(FakeResponse(200, json_data=payload))
     repo = client.get_repository_by_id(42)
     assert repo is not None and repo.stargazers_count == 5
+    assert repo.homepage == "https://example.com"
