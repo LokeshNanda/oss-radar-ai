@@ -22,6 +22,7 @@ class Repository:
     created_at: datetime
     updated_at: datetime
     owner_login: str
+    homepage: Optional[str] = None
 
     @staticmethod
     def from_api_response(payload: Dict[str, Any]) -> "Repository":
@@ -31,6 +32,7 @@ class Repository:
         owner = payload.get("owner") or {}
 
         topics: List[str] = payload.get("topics") or []
+        homepage = str(payload.get("homepage") or "").strip() or None
 
         return Repository(
             id=int(payload["id"]),
@@ -44,6 +46,7 @@ class Repository:
             created_at=created_at,
             updated_at=updated_at,
             owner_login=str(owner.get("login", "")),
+            homepage=homepage,
         )
 
 

@@ -80,8 +80,12 @@ def render_repo_page(
     )
     header = f"# {repo.full_name}\n\n"
     category_line = f"- **Category**: {category}\n" if category else ""
+    homepage_line = (
+        f"- **Homepage**: [{repo.homepage}]({repo.homepage})\n" if repo.homepage else ""
+    )
     meta = (
-        f"- **URL**: {repo.html_url}\n"
+        f"- **URL**: [{repo.html_url}]({repo.html_url})\n"
+        f"{homepage_line}"
         f"- **Stars**: {repo.stargazers_count}\n"
         f"- **Language**: {repo.language or 'Unknown'}\n"
         f"{category_line}"

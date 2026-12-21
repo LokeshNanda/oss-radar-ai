@@ -7,7 +7,8 @@ category: Other
 
 # gary23w/f-ck_data_brokers
 
-- **URL**: https://github.com/gary23w/f-ck_data_brokers
+- **URL**: [https://github.com/gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)
+- **Homepage**: [https://databrokers.dev](https://databrokers.dev)
 - **Stars**: 3079
 - **Language**: Python
 - **Category**: Other

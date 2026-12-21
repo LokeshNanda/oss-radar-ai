@@ -1,4 +1,5 @@
 """Tests for markdown generation."""
+from dataclasses import replace
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -32,6 +33,13 @@ def test_render_repo_page_with_category():
 def test_render_repo_page_without_category_unchanged():
     page = render_repo_page(make_repo(), "body")
     assert "category:" not in page
+
+
+def test_render_repo_page_links_source_and_homepage():
+    repo = replace(make_repo(), homepage="https://example.com")
+    page = render_repo_page(repo, "body")
+    assert "[https://github.com/o/r](https://github.com/o/r)" in page
+    assert "- **Homepage**: [https://example.com](https://example.com)" in page
 
 
 def test_archive_groups_by_month(tmp_path: Path):
