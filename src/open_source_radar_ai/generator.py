@@ -69,6 +69,12 @@ def render_repo_page(
     repo: Repository, analysis_markdown: str, *, category: str | None = None
 ) -> str:
     """Render a repository report page."""
+    homepage = (repo.homepage_url or "").strip()
+    if not re.match(r"^https?://", homepage, flags=re.IGNORECASE):
+        homepage = ""
+    if homepage.rstrip("/") == repo.html_url.rstrip("/"):
+        homepage = ""
+
     category_fm = f"category: {category}\n" if category else ""
     frontmatter = (
         "---\n"
@@ -80,8 +86,10 @@ def render_repo_page(
     )
     header = f"# {repo.full_name}\n\n"
     category_line = f"- **Category**: {category}\n" if category else ""
+    homepage_line = f"- **Website**: [{homepage}]({homepage})\n" if homepage else ""
     meta = (
         f"- **URL**: {repo.html_url}\n"
+        f"{homepage_line}"
         f"- **Stars**: {repo.stargazers_count}\n"
         f"- **Language**: {repo.language or 'Unknown'}\n"
         f"{category_line}"

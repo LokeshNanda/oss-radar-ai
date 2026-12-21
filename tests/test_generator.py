@@ -6,7 +6,7 @@ from open_source_radar_ai.generator import render_repo_page
 from open_source_radar_ai.models import Repository
 
 
-def make_repo() -> Repository:
+def make_repo(*, homepage_url: str | None = None) -> Repository:
     now = datetime(2026, 7, 20, tzinfo=timezone.utc)
     return Repository(
         id=1,
@@ -20,6 +20,7 @@ def make_repo() -> Repository:
         created_at=now,
         updated_at=now,
         owner_login="o",
+        homepage_url=homepage_url,
     )
 
 
@@ -32,6 +33,27 @@ def test_render_repo_page_with_category():
 def test_render_repo_page_without_category_unchanged():
     page = render_repo_page(make_repo(), "body")
     assert "category:" not in page
+
+
+def test_render_repo_page_links_distinct_http_homepage():
+    page = render_repo_page(
+        make_repo(homepage_url="https://project.example/"),
+        "body",
+    )
+    assert (
+        "- **Website**: [https://project.example/](https://project.example/)"
+        in page
+    )
+
+
+def test_render_repo_page_omits_invalid_or_duplicate_homepage():
+    invalid = render_repo_page(make_repo(homepage_url="javascript:alert(1)"), "body")
+    duplicate = render_repo_page(
+        make_repo(homepage_url="https://github.com/o/r/"),
+        "body",
+    )
+    assert "- **Website**:" not in invalid
+    assert "- **Website**:" not in duplicate
 
 
 def test_archive_groups_by_month(tmp_path: Path):
