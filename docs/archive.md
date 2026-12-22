@@ -8,6 +8,7 @@ Browse weekly reports by date.
 
 ## December 2026
 
+- [Week of 2026-12-21](reports/2026-12-21.md)
 - [Week of 2026-12-14](reports/2026-12-14.md)
 - [Week of 2026-12-07](reports/2026-12-07.md)
 ## November 2026

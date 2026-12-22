@@ -5,6 +5,13 @@
 <link>https://lokeshnanda.github.io/oss-radar-ai/</link>
 <description>AI-curated GitHub trending repositories, updated weekly.</description>
 <item>
+<title>Open Source Radar — Week of 2026-12-21</title>
+<link>https://lokeshnanda.github.io/oss-radar-ai/reports/2026-12-21/</link>
+<guid>https://lokeshnanda.github.io/oss-radar-ai/reports/2026-12-21/</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<description>&lt;ul&gt;&lt;li&gt;walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.&lt;/li&gt;&lt;li&gt;anthropics/rattle&lt;/li&gt;&lt;li&gt;the-shop/mitnc — MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC&lt;/li&gt;&lt;li&gt;jonathanmuller/NoModem — LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.&lt;/li&gt;&lt;li&gt;saadkamal/opensky — The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.&lt;/li&gt;&lt;li&gt;azakhary/humanoit — Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.&lt;/li&gt;&lt;li&gt;lymvista/DeskDive — Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows &amp;amp; macOS. &amp;lt;6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.&lt;/li&gt;&lt;li&gt;GuangYiDing/OPPO-Pad-Mini-macOS-Release — Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images &amp;amp; dual-boot guides&lt;/li&gt;&lt;li&gt;Bndrwe/bob — 3D modeling, animation and photoreal rendering for AI agents. 189x faster than Blender on average across 31 benchmark parts. One 1.22 MB file, no dependencies.&lt;/li&gt;&lt;li&gt;SirilLM/siri-llm — Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型&lt;/li&gt;&lt;/ul&gt;</description>
+</item>
+<item>
 <title>Open Source Radar — Week of 2026-12-14</title>
 <link>https://lokeshnanda.github.io/oss-radar-ai/reports/2026-12-14/</link>
 <guid>https://lokeshnanda.github.io/oss-radar-ai/reports/2026-12-14/</guid>
@@ -80,13 +87,6 @@
 <guid>https://lokeshnanda.github.io/oss-radar-ai/reports/2026-10-05/</guid>
 <pubDate>Mon, 05 Oct 2026 00:00:00 +0000</pubDate>
 <description>&lt;ul&gt;&lt;li&gt;KKKKhazix/AIHOT — 一个自己找热点、自己写日报的网站框架。把信源和精选标准换成你的，它就是你的行业热点站。&lt;/li&gt;&lt;li&gt;rehan-remade/universal-modder — Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/audio, in-game testing, showcase videos.&lt;/li&gt;&lt;li&gt;CopilotKit/OpenDots — Your always-on AI coworkers that move between text, calls, and Slack.&lt;/li&gt;&lt;li&gt;feder-cr/dots — Open-source dots for the web: an AI agent with its own browser, one that does not get blocked.&lt;/li&gt;&lt;li&gt;nanaism/yomiyasu — AI生成の日本語を自然な日本語へ推敲するAgent Skill / Agent Skill for Refining AI-Generated Japanese into Natural Japanese&lt;/li&gt;&lt;li&gt;storytold/photocraft — An open-source, clean-room reimplementation of Adobe Photoshop in pure Rust&lt;/li&gt;&lt;li&gt;wy51ai/floorplan-3d&lt;/li&gt;&lt;li&gt;firelex/jeff — Millisecond decisions, any domain: a 0.8B open "System 1" model that picks between your options with calibrated probabilities. One base, swappable LoRA adapters, on your own hardware.&lt;/li&gt;&lt;li&gt;facebookincubator/muse-gadget-sdk — Open source SDK to build Muse gadgets&lt;/li&gt;&lt;li&gt;QingYunA/answer-me-with-html — Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。&lt;/li&gt;&lt;/ul&gt;</description>
-</item>
-<item>
-<title>Open Source Radar — Week of 2026-09-28</title>
-<link>https://lokeshnanda.github.io/oss-radar-ai/reports/2026-09-28/</link>
-<guid>https://lokeshnanda.github.io/oss-radar-ai/reports/2026-09-28/</guid>
-<pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
-<description>&lt;ul&gt;&lt;li&gt;jev-chat/jev-chat-jarvis — 装在手机上的对话副驾：在 QQ / X / 飞书里读懂对方、给出候选回复、一键填入输入框，发不发由你。非侵入，只读屏幕，不 hook 不改包。&lt;/li&gt;&lt;li&gt;Contrastive-LM/CLM&lt;/li&gt;&lt;li&gt;unreallabsai/unreal-agent — Async-first agent harness&lt;/li&gt;&lt;li&gt;tobi/disktree — A treemap for finding and removing what fills your disk, for Omarchy. Rust + GPUI.&lt;/li&gt;&lt;li&gt;mexicat/pdoom-video — Code-rendered music video for "I'm Upping My P(doom)"&lt;/li&gt;&lt;li&gt;yetone/magpie — Every agent's model. One place. Codex on DeepSeek, Claude Code on Kimi, from the menu bar.&lt;/li&gt;&lt;li&gt;JohnHeibel/PDoomVideo — Source code for the Claude Opus 5.5 music video for I'm Upping My P(doom)&lt;/li&gt;&lt;li&gt;dzhng/jevgrep — Find code by asking what it does. A CLI for coding agents that uses Jev to discover relevant files and source context.&lt;/li&gt;&lt;li&gt;deepopen-com/deepopen — 非自回归System 1决策引擎，专为结构化类型决策场景设计  DeepOpen Multilingual, non-autoregressive System 1 decision engine. &lt;/li&gt;&lt;li&gt;mikehasa/golive-skill — Take your agent-built product live: hosting, database, domain, email, payments — on your own accounts. Open-source Agent Skill + zero-dependency Node CLI: detect → plan → approve → apply → verify. No GoLive account, backend or telemetry.&lt;/li&gt;&lt;/ul&gt;</description>
 </item>
 </channel>
 </rss>

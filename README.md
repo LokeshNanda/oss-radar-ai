@@ -16,18 +16,18 @@ Every Monday, this project finds the most-starred repositories created on GitHub
 ## 📡 This week's radar
 
 <!-- RADAR:START -->
-_Week of 2026-12-14_
+_Week of 2026-12-21_
 
-- [`tiann/iDroid`](https://github.com/tiann/iDroid) — Open an app. You're in iOS. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/tiann--idroid/))
-- [`51bodila/all-uncensored-ai`](https://github.com/51bodila/all-uncensored-ai) — Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/51bodila--all-uncensored-ai/))
-- [`RitOnchain/awesome-claude-trading`](https://github.com/RitOnchain/awesome-claude-trading) — Curated list of awesome Claude trading resources. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/ritonchain--awesome-claude-trading/))
-- [`51bodila/quant-trading-math`](https://github.com/51bodila/quant-trading-math) — The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/51bodila--quant-trading-math/))
-- [`anshpay/simbox`](https://github.com/anshpay/simbox) — Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/anshpay--simbox/))
-- [`Misakago/langcore-live2d-studio`](https://github.com/Misakago/langcore-live2d-studio) — LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台 ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/misakago--langcore-live2d-studio/))
-- [`QwenLM/Qwen-SVG`](https://github.com/QwenLM/Qwen-SVG) ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/qwenlm--qwen-svg/))
-- [`sai2fast/zword`](https://github.com/sai2fast/zword) — The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/sai2fast--zword/))
-- [`RitOnchain/awesome-free-ai-apis`](https://github.com/RitOnchain/awesome-free-ai-apis) — Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/ritonchain--awesome-free-ai-apis/))
-- [`ACE-Music/ACE-Music-V1-Flash`](https://github.com/ACE-Music/ACE-Music-V1-Flash) — ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/ace-music--ace-music-v1-flash/))
+- [`walidboulanouar/freefall`](https://github.com/walidboulanouar/freefall) — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/walidboulanouar--freefall/))
+- [`anthropics/rattle`](https://github.com/anthropics/rattle) ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/anthropics--rattle/))
+- [`the-shop/mitnc`](https://github.com/the-shop/mitnc) — MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/the-shop--mitnc/))
+- [`jonathanmuller/NoModem`](https://github.com/jonathanmuller/NoModem) — LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/jonathanmuller--nomodem/))
+- [`saadkamal/opensky`](https://github.com/saadkamal/opensky) — The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/saadkamal--opensky/))
+- [`azakhary/humanoit`](https://github.com/azakhary/humanoit) — Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/azakhary--humanoit/))
+- [`lymvista/DeskDive`](https://github.com/lymvista/DeskDive) — Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/lymvista--deskdive/))
+- [`GuangYiDing/OPPO-Pad-Mini-macOS-Release`](https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release) — Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/guangyiding--oppo-pad-mini-macos-release/))
+- [`Bndrwe/bob`](https://github.com/Bndrwe/bob) — 3D modeling, animation and photoreal rendering for AI agents. 189x faster than Blender on average across 31 benchmark parts. One 1.22 MB file, no dependencies. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/bndrwe--bob/))
+- [`SirilLM/siri-llm`](https://github.com/SirilLM/siri-llm) — Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/sirillm--siri-llm/))
 <!-- RADAR:END -->
 
 ---

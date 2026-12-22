@@ -4,6 +4,11 @@ title: AI & Agents
 
 # AI & Agents
 
+- [`walidboulanouar/freefall`](../repos/walidboulanouar--freefall.md) — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. (⭐ 39632, week of 2026-12-21)
+- [`saadkamal/opensky`](../repos/saadkamal--opensky.md) — The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. (⭐ 7278, week of 2026-12-21)
+- [`lymvista/DeskDive`](../repos/lymvista--deskdive.md) — Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP. (⭐ 5191, week of 2026-12-21)
+- [`Bndrwe/bob`](../repos/bndrwe--bob.md) — 3D modeling, animation and photoreal rendering for AI agents. 189x faster than Blender on average across 31 benchmark parts. One 1.22 MB file, no dependencies. (⭐ 2955, week of 2026-12-21)
+- [`SirilLM/siri-llm`](../repos/sirillm--siri-llm.md) — Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 (⭐ 2593, week of 2026-12-21)
 - [`51bodila/all-uncensored-ai`](../repos/51bodila--all-uncensored-ai.md) — Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. (⭐ 6629, week of 2026-12-14)
 - [`RitOnchain/awesome-free-ai-apis`](../repos/ritonchain--awesome-free-ai-apis.md) — Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month. (⭐ 2846, week of 2026-12-14)
 - [`ACE-Music/ACE-Music-V1-Flash`](../repos/ace-music--ace-music-v1-flash.md) — ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++. (⭐ 2404, week of 2026-12-14)
