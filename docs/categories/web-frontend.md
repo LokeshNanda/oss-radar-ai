@@ -4,6 +4,7 @@ title: Web & Frontend
 
 # Web & Frontend
 
+- [`canaone-ca/canada-one`](../repos/canaone-ca--canada-one.md) — Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services. (⭐ 1957, week of 2026-12-28)
 - [`azakhary/humanoit`](../repos/azakhary--humanoit.md) — Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation. (⭐ 6607, week of 2026-12-21)
 - [`Misakago/langcore-live2d-studio`](../repos/misakago--langcore-live2d-studio.md) — LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台 (⭐ 3303, week of 2026-12-14)
 - [`deepseek-ai/chat-demo`](../repos/deepseek-ai--chat-demo.md) — Chat Demo (⭐ 3868, week of 2026-11-16)

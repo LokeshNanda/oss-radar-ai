@@ -1,115 +1,115 @@
 {
-  "generated_on": "2026-12-21",
+  "generated_on": "2026-12-28",
   "repos": [
     {
-      "category": "AI & Agents",
-      "date_featured": "2026-12-21",
-      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "full_name": "walidboulanouar/freefall",
-      "html_url": "https://github.com/walidboulanouar/freefall",
-      "id": 1497050842,
-      "language": "Python",
-      "page": "repos/walidboulanouar--freefall.md",
-      "stars_at_feature": 39632
-    },
-    {
-      "category": "Languages & Runtimes",
-      "date_featured": "2026-12-21",
-      "description": null,
-      "full_name": "anthropics/rattle",
-      "html_url": "https://github.com/anthropics/rattle",
-      "id": 1500835946,
+      "category": "Other",
+      "date_featured": "2026-12-28",
+      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "full_name": "fursonek/smooth",
+      "html_url": "https://github.com/fursonek/smooth",
+      "id": 1510691550,
       "language": "Rust",
-      "page": "repos/anthropics--rattle.md",
-      "stars_at_feature": 31030
-    },
-    {
-      "category": "Other",
-      "date_featured": "2026-12-21",
-      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-      "full_name": "the-shop/mitnc",
-      "html_url": "https://github.com/the-shop/mitnc",
-      "id": 1503277210,
-      "language": null,
-      "page": "repos/the-shop--mitnc.md",
-      "stars_at_feature": 21361
-    },
-    {
-      "category": "Other",
-      "date_featured": "2026-12-21",
-      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-      "full_name": "jonathanmuller/NoModem",
-      "html_url": "https://github.com/jonathanmuller/NoModem",
-      "id": 1500399727,
-      "language": "C",
-      "page": "repos/jonathanmuller--nomodem.md",
-      "stars_at_feature": 10309
+      "page": "repos/fursonek--smooth.md",
+      "stars_at_feature": 10107
     },
     {
       "category": "AI & Agents",
-      "date_featured": "2026-12-21",
-      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-      "full_name": "saadkamal/opensky",
-      "html_url": "https://github.com/saadkamal/opensky",
-      "id": 1496974666,
+      "date_featured": "2026-12-28",
+      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "full_name": "yetone/alma",
+      "html_url": "https://github.com/yetone/alma",
+      "id": 1510069953,
+      "language": "Go",
+      "page": "repos/yetone--alma.md",
+      "stars_at_feature": 7555
+    },
+    {
+      "category": "Developer Tools",
+      "date_featured": "2026-12-28",
+      "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+      "full_name": "21ar/open-ui",
+      "html_url": "https://github.com/21ar/open-ui",
+      "id": 1505220364,
+      "language": "Python",
+      "page": "repos/21ar--open-ui.md",
+      "stars_at_feature": 5856
+    },
+    {
+      "category": "Other",
+      "date_featured": "2026-12-28",
+      "description": "A code-first film studio written in Blood",
+      "full_name": "anomalyco/bloodshot",
+      "html_url": "https://github.com/anomalyco/bloodshot",
+      "id": 1511861985,
+      "language": "C",
+      "page": "repos/anomalyco--bloodshot.md",
+      "stars_at_feature": 5327
+    },
+    {
+      "category": "Developer Tools",
+      "date_featured": "2026-12-28",
+      "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "full_name": "context-dot-dev/blood-browser",
+      "html_url": "https://github.com/context-dot-dev/blood-browser",
+      "id": 1511877451,
       "language": "JavaScript",
-      "page": "repos/saadkamal--opensky.md",
-      "stars_at_feature": 7278
+      "page": "repos/context-dot-dev--blood-browser.md",
+      "stars_at_feature": 3920
+    },
+    {
+      "category": "AI & Agents",
+      "date_featured": "2026-12-28",
+      "description": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
+      "full_name": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "html_url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "id": 1509859313,
+      "language": null,
+      "page": "repos/arezoumarita2-spec--ai-image-video-generators-no-filter.md",
+      "stars_at_feature": 3277
+    },
+    {
+      "category": "AI & Agents",
+      "date_featured": "2026-12-28",
+      "description": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
+      "full_name": "User-fpj/-NSFW-AI-Image-Video-Generator",
+      "html_url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
+      "id": 1512882431,
+      "language": null,
+      "page": "repos/user-fpj--nsfw-ai-image-video-generator.md",
+      "stars_at_feature": 2613
+    },
+    {
+      "category": "Developer Tools",
+      "date_featured": "2026-12-28",
+      "description": "\u8f7b\u91cf\u7b80\u6d01\u7684Claude Code\u684c\u9762\u7aef\u63d2\u4ef6\u6846\u67b6\uff0c\u5185\u7f6e\u53cd\u68c0\u6d4b\u63d2\u4ef6\u3002Fuck Claude! (\u256c\u2594\u76bf\u2594)\u256f",
+      "full_name": "LiteLoaderCC/LiteloaderCC",
+      "html_url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+      "id": 1508117110,
+      "language": "JavaScript",
+      "page": "repos/liteloadercc--liteloadercc.md",
+      "stars_at_feature": 2161
     },
     {
       "category": "Web & Frontend",
-      "date_featured": "2026-12-21",
-      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-      "full_name": "azakhary/humanoit",
-      "html_url": "https://github.com/azakhary/humanoit",
-      "id": 1498030094,
+      "date_featured": "2026-12-28",
+      "description": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
+      "full_name": "canaone-ca/canada-one",
+      "html_url": "https://github.com/canaone-ca/canada-one",
+      "id": 1509944576,
       "language": "JavaScript",
-      "page": "repos/azakhary--humanoit.md",
-      "stars_at_feature": 6607
+      "page": "repos/canaone-ca--canada-one.md",
+      "stars_at_feature": 1957
     },
     {
-      "category": "AI & Agents",
-      "date_featured": "2026-12-21",
-      "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-      "full_name": "lymvista/DeskDive",
-      "html_url": "https://github.com/lymvista/DeskDive",
-      "id": 1497571407,
-      "language": "Rust",
-      "page": "repos/lymvista--deskdive.md",
-      "stars_at_feature": 5191
-    },
-    {
-      "category": "Other",
-      "date_featured": "2026-12-21",
-      "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
-      "full_name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-      "html_url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-      "id": 1499332805,
-      "language": "C++",
-      "page": "repos/guangyiding--oppo-pad-mini-macos-release.md",
-      "stars_at_feature": 3203
-    },
-    {
-      "category": "AI & Agents",
-      "date_featured": "2026-12-21",
-      "description": "3D modeling, animation and photoreal rendering for AI agents. 189x faster than Blender on average across 31 benchmark parts. One 1.22 MB file, no dependencies.",
-      "full_name": "Bndrwe/bob",
-      "html_url": "https://github.com/Bndrwe/bob",
-      "id": 1502548912,
+      "category": "Security",
+      "date_featured": "2026-12-28",
+      "description": "Codex \u7834\u7532\uff08codex jailbreak\uff09\uff1acodex \u7834\u7532\u63d0\u793a\u8bcd / \u7834\u7532\u6307\u4ee4 / \u7834\u7532 skill\uff0c\u517c\u5bb9 codex \u7834\u7532 github\u3001codex \u7834\u9650\u7834\u7532\u3001codex \u63a5\u5165 deepseek \u7834\u7532\u3001gpt \u7834\u7532\u3001codex jailbreak prompt / guide\u3002",
+      "full_name": "vunokfertoas/codex-jailbreak",
+      "html_url": "https://github.com/vunokfertoas/codex-jailbreak",
+      "id": 1506266957,
       "language": "Python",
-      "page": "repos/bndrwe--bob.md",
-      "stars_at_feature": 2955
-    },
-    {
-      "category": "AI & Agents",
-      "date_featured": "2026-12-21",
-      "description": "Siri \u5927\u6a21\u578b\uff1a\u628a Siri \u7684\u901a\u7528\u95ee\u7b54\u548c\u753b\u56fe\u6539\u6210\u4f60\u81ea\u5df1\u7684\u5927\u6a21\u578b",
-      "full_name": "SirilLM/siri-llm",
-      "html_url": "https://github.com/SirilLM/siri-llm",
-      "id": 1499319429,
-      "language": "JavaScript",
-      "page": "repos/sirillm--siri-llm.md",
-      "stars_at_feature": 2593
+      "page": "repos/vunokfertoas--codex-jailbreak.md",
+      "stars_at_feature": 1919
     }
   ]
 }

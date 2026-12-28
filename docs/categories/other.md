@@ -4,6 +4,8 @@ title: Other
 
 # Other
 
+- [`fursonek/smooth`](../repos/fursonek--smooth.md) — A bar, home panel, Start and window switcher for Windows 11, written in Rust (⭐ 10107, week of 2026-12-28)
+- [`anomalyco/bloodshot`](../repos/anomalyco--bloodshot.md) — A code-first film studio written in Blood (⭐ 5327, week of 2026-12-28)
 - [`the-shop/mitnc`](../repos/the-shop--mitnc.md) — MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC (⭐ 21361, week of 2026-12-21)
 - [`jonathanmuller/NoModem`](../repos/jonathanmuller--nomodem.md) — LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner. (⭐ 10309, week of 2026-12-21)
 - [`GuangYiDing/OPPO-Pad-Mini-macOS-Release`](../repos/guangyiding--oppo-pad-mini-macos-release.md) — Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides (⭐ 3203, week of 2026-12-21)

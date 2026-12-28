@@ -16,18 +16,18 @@ Every Monday, this project finds the most-starred repositories created on GitHub
 ## 📡 This week's radar
 
 <!-- RADAR:START -->
-_Week of 2026-12-21_
+_Week of 2026-12-28_
 
-- [`walidboulanouar/freefall`](https://github.com/walidboulanouar/freefall) — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/walidboulanouar--freefall/))
-- [`anthropics/rattle`](https://github.com/anthropics/rattle) ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/anthropics--rattle/))
-- [`the-shop/mitnc`](https://github.com/the-shop/mitnc) — MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/the-shop--mitnc/))
-- [`jonathanmuller/NoModem`](https://github.com/jonathanmuller/NoModem) — LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/jonathanmuller--nomodem/))
-- [`saadkamal/opensky`](https://github.com/saadkamal/opensky) — The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/saadkamal--opensky/))
-- [`azakhary/humanoit`](https://github.com/azakhary/humanoit) — Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/azakhary--humanoit/))
-- [`lymvista/DeskDive`](https://github.com/lymvista/DeskDive) — Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/lymvista--deskdive/))
-- [`GuangYiDing/OPPO-Pad-Mini-macOS-Release`](https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release) — Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/guangyiding--oppo-pad-mini-macos-release/))
-- [`Bndrwe/bob`](https://github.com/Bndrwe/bob) — 3D modeling, animation and photoreal rendering for AI agents. 189x faster than Blender on average across 31 benchmark parts. One 1.22 MB file, no dependencies. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/bndrwe--bob/))
-- [`SirilLM/siri-llm`](https://github.com/SirilLM/siri-llm) — Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/sirillm--siri-llm/))
+- [`fursonek/smooth`](https://github.com/fursonek/smooth) — A bar, home panel, Start and window switcher for Windows 11, written in Rust ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/fursonek--smooth/))
+- [`yetone/alma`](https://github.com/yetone/alma) — AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/yetone--alma/))
+- [`21ar/open-ui`](https://github.com/21ar/open-ui) — A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/21ar--open-ui/))
+- [`anomalyco/bloodshot`](https://github.com/anomalyco/bloodshot) — A code-first film studio written in Blood ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/anomalyco--bloodshot/))
+- [`context-dot-dev/blood-browser`](https://github.com/context-dot-dev/blood-browser) — A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/context-dot-dev--blood-browser/))
+- [`arezoumarita2-spec/ai-image-video-generators-no-filter`](https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter) — Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/arezoumarita2-spec--ai-image-video-generators-no-filter/))
+- [`User-fpj/-NSFW-AI-Image-Video-Generator`](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator) — 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/ ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/user-fpj--nsfw-ai-image-video-generator/))
+- [`LiteLoaderCC/LiteloaderCC`](https://github.com/LiteLoaderCC/LiteloaderCC) — 轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯ ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/liteloadercc--liteloadercc/))
+- [`canaone-ca/canada-one`](https://github.com/canaone-ca/canada-one) — Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services. ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/canaone-ca--canada-one/))
+- [`vunokfertoas/codex-jailbreak`](https://github.com/vunokfertoas/codex-jailbreak) — Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。 ([analysis](https://lokeshnanda.github.io/oss-radar-ai/repos/vunokfertoas--codex-jailbreak/))
 <!-- RADAR:END -->
 
 ---

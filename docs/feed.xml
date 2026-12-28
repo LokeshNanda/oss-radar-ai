@@ -5,6 +5,13 @@
 <link>https://lokeshnanda.github.io/oss-radar-ai/</link>
 <description>AI-curated GitHub trending repositories, updated weekly.</description>
 <item>
+<title>Open Source Radar — Week of 2026-12-28</title>
+<link>https://lokeshnanda.github.io/oss-radar-ai/reports/2026-12-28/</link>
+<guid>https://lokeshnanda.github.io/oss-radar-ai/reports/2026-12-28/</guid>
+<pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+<description>&lt;ul&gt;&lt;li&gt;fursonek/smooth — A bar, home panel, Start and window switcher for Windows 11, written in Rust&lt;/li&gt;&lt;li&gt;yetone/alma — AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android&lt;/li&gt;&lt;li&gt;21ar/open-ui — A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.&lt;/li&gt;&lt;li&gt;anomalyco/bloodshot — A code-first film studio written in Blood&lt;/li&gt;&lt;li&gt;context-dot-dev/blood-browser — A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file&lt;/li&gt;&lt;li&gt;arezoumarita2-spec/ai-image-video-generators-no-filter — Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com&lt;/li&gt;&lt;li&gt;User-fpj/-NSFW-AI-Image-Video-Generator —  2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/&lt;/li&gt;&lt;li&gt;LiteLoaderCC/LiteloaderCC — 轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯&lt;/li&gt;&lt;li&gt;canaone-ca/canada-one — Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.&lt;/li&gt;&lt;li&gt;vunokfertoas/codex-jailbreak — Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。&lt;/li&gt;&lt;/ul&gt;</description>
+</item>
+<item>
 <title>Open Source Radar — Week of 2026-12-21</title>
 <link>https://lokeshnanda.github.io/oss-radar-ai/reports/2026-12-21/</link>
 <guid>https://lokeshnanda.github.io/oss-radar-ai/reports/2026-12-21/</guid>
@@ -80,13 +87,6 @@
 <guid>https://lokeshnanda.github.io/oss-radar-ai/reports/2026-10-12/</guid>
 <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
 <description>&lt;ul&gt;&lt;li&gt;openai/math&lt;/li&gt;&lt;li&gt;storytold/wordcraft — An open-source, clean-room reimplementation of Microsoft Word in pure Rust&lt;/li&gt;&lt;li&gt;wheresryan22/anatomy — An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.&lt;/li&gt;&lt;li&gt;alchaincyf/huashu-art-motion — 艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。&lt;/li&gt;&lt;li&gt;mhtsec/ARTEX — AI 自主渗透测试系统 | 百度“agent+”攻防挑战赛冠军项目&lt;/li&gt;&lt;li&gt;storytold/gridcraft — GridCraft: an open-source, clean-room spreadsheet (Microsoft Excel-style) in pure Rust. By ArtCraft.&lt;/li&gt;&lt;li&gt;zhongerxin/iPhone-use — 让 Codex 通过 USB 操作真实 iPhone：引导安装、App 自动化、实时屏幕与截图回退。&lt;/li&gt;&lt;li&gt;storytold/cadcraft — CADCraft: computer-aided design and drafting — an open-source, clean-room AutoCAD-style app in pure Rust&lt;/li&gt;&lt;li&gt;LosaLosSantos/aurelio-finance — Open-source personal finance app with an AI financial advisor: track your net worth, investments, ETFs, cash and debts on your own computer.&lt;/li&gt;&lt;li&gt;nullmoth/nvidia-macos-driver — Metal driver for NVIDIA GeForce RTX cards on macOS 15 Sequoia (Intel / OpenCore). Free, source included.&lt;/li&gt;&lt;/ul&gt;</description>
-</item>
-<item>
-<title>Open Source Radar — Week of 2026-10-05</title>
-<link>https://lokeshnanda.github.io/oss-radar-ai/reports/2026-10-05/</link>
-<guid>https://lokeshnanda.github.io/oss-radar-ai/reports/2026-10-05/</guid>
-<pubDate>Mon, 05 Oct 2026 00:00:00 +0000</pubDate>
-<description>&lt;ul&gt;&lt;li&gt;KKKKhazix/AIHOT — 一个自己找热点、自己写日报的网站框架。把信源和精选标准换成你的，它就是你的行业热点站。&lt;/li&gt;&lt;li&gt;rehan-remade/universal-modder — Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/audio, in-game testing, showcase videos.&lt;/li&gt;&lt;li&gt;CopilotKit/OpenDots — Your always-on AI coworkers that move between text, calls, and Slack.&lt;/li&gt;&lt;li&gt;feder-cr/dots — Open-source dots for the web: an AI agent with its own browser, one that does not get blocked.&lt;/li&gt;&lt;li&gt;nanaism/yomiyasu — AI生成の日本語を自然な日本語へ推敲するAgent Skill / Agent Skill for Refining AI-Generated Japanese into Natural Japanese&lt;/li&gt;&lt;li&gt;storytold/photocraft — An open-source, clean-room reimplementation of Adobe Photoshop in pure Rust&lt;/li&gt;&lt;li&gt;wy51ai/floorplan-3d&lt;/li&gt;&lt;li&gt;firelex/jeff — Millisecond decisions, any domain: a 0.8B open "System 1" model that picks between your options with calibrated probabilities. One base, swappable LoRA adapters, on your own hardware.&lt;/li&gt;&lt;li&gt;facebookincubator/muse-gadget-sdk — Open source SDK to build Muse gadgets&lt;/li&gt;&lt;li&gt;QingYunA/answer-me-with-html — Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。&lt;/li&gt;&lt;/ul&gt;</description>
 </item>
 </channel>
 </rss>

@@ -4,6 +4,9 @@ title: AI & Agents
 
 # AI & Agents
 
+- [`yetone/alma`](../repos/yetone--alma.md) — AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android (⭐ 7555, week of 2026-12-28)
+- [`arezoumarita2-spec/ai-image-video-generators-no-filter`](../repos/arezoumarita2-spec--ai-image-video-generators-no-filter.md) — Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com (⭐ 3277, week of 2026-12-28)
+- [`User-fpj/-NSFW-AI-Image-Video-Generator`](../repos/user-fpj--nsfw-ai-image-video-generator.md) — 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/ (⭐ 2613, week of 2026-12-28)
 - [`walidboulanouar/freefall`](../repos/walidboulanouar--freefall.md) — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. (⭐ 39632, week of 2026-12-21)
 - [`saadkamal/opensky`](../repos/saadkamal--opensky.md) — The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. (⭐ 7278, week of 2026-12-21)
 - [`lymvista/DeskDive`](../repos/lymvista--deskdive.md) — Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP. (⭐ 5191, week of 2026-12-21)

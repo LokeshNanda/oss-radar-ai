@@ -4,6 +4,9 @@ title: Developer Tools
 
 # Developer Tools
 
+- [`21ar/open-ui`](../repos/21ar--open-ui.md) — A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers. (⭐ 5856, week of 2026-12-28)
+- [`context-dot-dev/blood-browser`](../repos/context-dot-dev--blood-browser.md) — A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file (⭐ 3920, week of 2026-12-28)
+- [`LiteLoaderCC/LiteloaderCC`](../repos/liteloadercc--liteloadercc.md) — 轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯ (⭐ 2161, week of 2026-12-28)
 - [`51bodila/quant-trading-math`](../repos/51bodila--quant-trading-math.md) — The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included. (⭐ 3886, week of 2026-12-14)
 - [`anshpay/simbox`](../repos/anshpay--simbox.md) — Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM. (⭐ 3340, week of 2026-12-14)
 - [`sai2fast/zword`](../repos/sai2fast--zword.md) — The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes. (⭐ 2969, week of 2026-12-14)
