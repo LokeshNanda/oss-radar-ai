@@ -22,6 +22,7 @@ class Repository:
     created_at: datetime
     updated_at: datetime
     owner_login: str
+    homepage_url: Optional[str] = None
 
     @staticmethod
     def from_api_response(payload: Dict[str, Any]) -> "Repository":
@@ -44,6 +45,7 @@ class Repository:
             created_at=created_at,
             updated_at=updated_at,
             owner_login=str(owner.get("login", "")),
+            homepage_url=payload.get("homepage"),
         )
 
 
